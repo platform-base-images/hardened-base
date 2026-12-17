@@ -24,7 +24,7 @@ USER root
 RUN apk add --no-cache \
       ca-certificates \
       tzdata \
-      nodejs-24 \
+      nodejs-24=24.24.0-r0 \
       npm && \
     apk upgrade --no-cache
 
