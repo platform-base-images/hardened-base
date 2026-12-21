@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1@sha256:2780b5c3bab67f1f76c781860de469442999ed1a0d7992a5efdf2cffc0e3d769
 # OpenJDK on Wolfi — distroless variant (JRE only, no shell, no Maven).
 # Use as the final runtime stage in multi-stage Dockerfiles.
-FROM cgr.dev/chainguard/jre:latest@sha256:c10c2e887cb6348524ed9017cecbaf73819dec8012ca7a05cf7a1eac0e11c73e
+FROM cgr.dev/chainguard/jre:latest@sha256:b5045fbe9d19d5b461f99445b45c83d752e186306a947751aeb0c2f887edfacb
 
 ARG BUILD_DATE
 ARG GIT_REVISION
